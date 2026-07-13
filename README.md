@@ -1,4 +1,4 @@
-# Ambilight — STM32F103 Bare-Metal LED Controller
+# Ambilight — STM32F103 LED Controller
 
 Masaüstü görüntü verisini ortam ışıklandırmasına dönüştüren, STM32F103C8T6 tabanlı özel gömülü sistem.
 
